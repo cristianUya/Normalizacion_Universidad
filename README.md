@@ -40,20 +40,14 @@ Se separó la información del profesor en la tabla `Profesor` y la información
 Se revisó si existían dependencias multivaluadas independientes dentro de las tablas. Con la información entregada en el ejercicio no se identifican datos independientes de ese tipo. Por eso, no fue necesario realizar otra separación. Las entidades y relaciones quedaron distribuidas en tablas independientes.
 
 ## Relaciones del modelo
-
 - Un departamento puede tener varios profesores (1:N).
 - Un profesor puede estar encargado de varios cursos (1:N).
 - Un estudiante puede matricular varios cursos y un curso puede tener varios estudiantes (N:M), relación que se resuelve con la tabla `Matricula`.
 
-## Supuestos utilizados
-El enunciado no especifica si un curso puede tener varios profesores ni si un profesor puede pertenecer a varios departamentos. Para construir el modelo se tomó el siguiente supuesto: cada curso tiene un profesor encargado y cada profesor pertenece a un departamento. Si las reglas reales de la universidad son diferentes, el modelo se debe ajustar.
 
 ## Cómo ejecutar los archivos SQL
 1. Abrir MySQL Workbench o el gestor de base de datos utilizado en clase.
-2. Ejecutar primero `sql/01_crear_base_datos.sql`.
-3. Ejecutar después `sql/02_crear_tablas.sql`.
-4. Revisar que se hayan creado las cinco tablas y sus relaciones.
+2. Ejecutar después `sql/02_crear_tablas.sql`.
+3. Revisar que se hayan creado las cinco tablas y sus relaciones.
 
-## Herramientas
-- MySQL
-- Diagrama entidad-relación en formato Mermaid (`.mmd`)
+
